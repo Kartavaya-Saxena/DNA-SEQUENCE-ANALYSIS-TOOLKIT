@@ -1,0 +1,25 @@
+DNA SEQUENCE ANALYSIS REPORT
+========================================
+
+Gene: NM_000546.6
+Description: NM_000546.6 Homo sapiens tumor protein p53 (TP53), transcript variant 1, mRNA
+Sequence Length: 2512
+A: 532
+T: 639
+G: 621
+C: 720
+U: 0
+GC Percentage: 53.38%
+----------------------------------------
+
+Gene: NM_005228.5
+Description: NM_005228.5 Homo sapiens epidermal growth factor receptor (EGFR), transcript variant 1, mRNA
+Sequence Length: 9905
+A: 2736
+T: 2436
+G: 2282
+C: 2451
+U: 0
+GC Percentage: 47.78%
+----------------------------------------
+
